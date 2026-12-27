@@ -1,0 +1,53 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Raw source data and local API caches
+data/raw/
+data/cache/
+data/downloads/
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.zip
+*.sqlite
+*.sqlite3
+*.db
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+.astro/
+.parcel-cache/
+coverage/
+
+# Editor, temporary and macOS files
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.log
