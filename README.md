@@ -2,6 +2,8 @@
 
 An interactive music discovery experience that follows the connections between artists. Explore a 3D galaxy, open an artist's world and see where documented musical relationships lead.
 
+**Live site:** [The Sound Universe](https://miladnooraei.github.io/the-sound-universe/)
+
 ## Experiences
 
 - **Artist Galaxy:** explore a 3D network or use the accessible searchable list, with evidence for documented links.
