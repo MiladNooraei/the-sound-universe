@@ -4,6 +4,6 @@ The Sound Universe is a planned interactive music discovery website exploring th
 
 ## Current status
 
-Data acquisition is **incomplete**: all 137 core artist IDs have been reviewed against MusicBrainz artist pages, while profiles and release-group pages are still being acquired. A local, evidence-linked graph is available for review. MusicBrainz service errors interrupted acquisition, and redistribution terms for ListenBrainz-derived similarity remain unconfirmed. No frontend or production model has been built.
+Data acquisition is **concluded for the frozen snapshot** of 890 artists, including 137 core artists. Offline analytical modeling is underway using MusicBrainz core metadata and Wikidata genres. Coverage is incomplete for guest-only recordings and peripheral discographies; no acoustic, streaming-popularity or audience-listening data is claimed. ListenBrainz-derived results remain excluded pending redistribution clarification. No frontend or production model has been built.
 
-See [project scope](docs/project_scope.md), [data feasibility](docs/data_feasibility.md), and the [acquisition report](docs/data_acquisition_report.md) for details and open questions. Raw datasets and local caches are excluded from version control.
+See [project scope](docs/project_scope.md), [analytical refinement and evaluation](docs/analytical_refinement.md), and the [dump extraction report](docs/musicbrainz_dump_extraction_report.md) for details and limitations. The [lazy-load asset manifest](data/analysis/lazy/manifest.json) describes the static analytical outputs. Raw datasets and local caches are excluded from version control.

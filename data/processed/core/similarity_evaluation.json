@@ -1,0 +1,361 @@
+{
+  "method": {
+    "genre": "Jaccard over Wikidata genre item IDs",
+    "network": "Jaccard over all typed graph neighbors; includes unverified release-group credits",
+    "hybrid": "equal mean where both signals exist",
+    "ties": "artist name"
+  },
+  "core_count": 137,
+  "core_with_genre": 137,
+  "core_with_network": 131,
+  "artists_with_positive_candidates": {
+    "genre": 137,
+    "network": 131,
+    "hybrid": 131
+  },
+  "genre_network_top5_mean_overlap": 0.5343511450381679,
+  "genre_network_comparison_artists": 131,
+  "sample": {
+    "Ariana Grande": {
+      "genre": [
+        {
+          "artist": "Justin Bieber",
+          "score": 1.0
+        },
+        {
+          "artist": "Madison Beer",
+          "score": 0.75
+        },
+        {
+          "artist": "Alicia Keys",
+          "score": 0.6667
+        },
+        {
+          "artist": "Anne-Marie",
+          "score": 0.6667
+        },
+        {
+          "artist": "Charlie Puth",
+          "score": 0.6667
+        }
+      ],
+      "network": [
+        {
+          "artist": "Beyoncé",
+          "score": 0.1263
+        },
+        {
+          "artist": "Megan Thee Stallion",
+          "score": 0.125
+        },
+        {
+          "artist": "Nicki Minaj",
+          "score": 0.1181
+        },
+        {
+          "artist": "Travis Scott",
+          "score": 0.1176
+        },
+        {
+          "artist": "John Legend",
+          "score": 0.1098
+        }
+      ],
+      "hybrid": [
+        {
+          "artist": "Justin Bieber",
+          "score": 0.5347
+        },
+        {
+          "artist": "Madison Beer",
+          "score": 0.375
+        },
+        {
+          "artist": "Charlie Puth",
+          "score": 0.3667
+        },
+        {
+          "artist": "Alicia Keys",
+          "score": 0.3542
+        },
+        {
+          "artist": "Anne-Marie",
+          "score": 0.3487
+        }
+      ]
+    },
+    "Taylor Swift": {
+      "genre": [
+        {
+          "artist": "Beyoncé",
+          "score": 0.6667
+        },
+        {
+          "artist": "ADÉLA",
+          "score": 0.5
+        },
+        {
+          "artist": "Conan Gray",
+          "score": 0.5
+        },
+        {
+          "artist": "Faouzia",
+          "score": 0.5
+        },
+        {
+          "artist": "Fifth Harmony",
+          "score": 0.5
+        }
+      ],
+      "network": [
+        {
+          "artist": "Bruno Mars",
+          "score": 0.0682
+        },
+        {
+          "artist": "The Weeknd",
+          "score": 0.0617
+        },
+        {
+          "artist": "P!nk",
+          "score": 0.0588
+        },
+        {
+          "artist": "Zedd",
+          "score": 0.0455
+        },
+        {
+          "artist": "Nicki Minaj",
+          "score": 0.0446
+        }
+      ],
+      "hybrid": [
+        {
+          "artist": "Beyoncé",
+          "score": 0.3458
+        },
+        {
+          "artist": "Jessie J",
+          "score": 0.2652
+        },
+        {
+          "artist": "Conan Gray",
+          "score": 0.25
+        },
+        {
+          "artist": "Faouzia",
+          "score": 0.25
+        },
+        {
+          "artist": "Fifth Harmony",
+          "score": 0.25
+        }
+      ]
+    },
+    "Dua Lipa": {
+      "genre": [
+        {
+          "artist": "Troye Sivan",
+          "score": 0.5
+        },
+        {
+          "artist": "Tove Lo",
+          "score": 0.375
+        },
+        {
+          "artist": "Avicii",
+          "score": 0.25
+        },
+        {
+          "artist": "Chappell Roan",
+          "score": 0.25
+        },
+        {
+          "artist": "Ellie Goulding",
+          "score": 0.25
+        }
+      ],
+      "network": [
+        {
+          "artist": "Lil Nas X",
+          "score": 0.16
+        },
+        {
+          "artist": "Camila Cabello",
+          "score": 0.1143
+        },
+        {
+          "artist": "Tove Lo",
+          "score": 0.0909
+        },
+        {
+          "artist": "Ellie Goulding",
+          "score": 0.0857
+        },
+        {
+          "artist": "Selena Gomez",
+          "score": 0.0789
+        }
+      ],
+      "hybrid": [
+        {
+          "artist": "Troye Sivan",
+          "score": 0.2656
+        },
+        {
+          "artist": "Tove Lo",
+          "score": 0.233
+        },
+        {
+          "artist": "Ellie Goulding",
+          "score": 0.1679
+        },
+        {
+          "artist": "Avicii",
+          "score": 0.145
+        },
+        {
+          "artist": "Halsey",
+          "score": 0.1265
+        }
+      ]
+    },
+    "Faouzia": {
+      "genre": [
+        {
+          "artist": "ADÉLA",
+          "score": 1.0
+        },
+        {
+          "artist": "Conan Gray",
+          "score": 1.0
+        },
+        {
+          "artist": "Fifth Harmony",
+          "score": 1.0
+        },
+        {
+          "artist": "James Arthur",
+          "score": 1.0
+        },
+        {
+          "artist": "Jessie J",
+          "score": 1.0
+        }
+      ],
+      "network": [
+        {
+          "artist": "Madison Beer",
+          "score": 0.25
+        },
+        {
+          "artist": "David Bowie",
+          "score": 0.1429
+        },
+        {
+          "artist": "Avicii",
+          "score": 0.1111
+        },
+        {
+          "artist": "Jessie J",
+          "score": 0.1
+        },
+        {
+          "artist": "Kelly Clarkson",
+          "score": 0.1
+        }
+      ],
+      "hybrid": [
+        {
+          "artist": "Jessie J",
+          "score": 0.55
+        },
+        {
+          "artist": "Conan Gray",
+          "score": 0.5
+        },
+        {
+          "artist": "Fifth Harmony",
+          "score": 0.5
+        },
+        {
+          "artist": "James Arthur",
+          "score": 0.5
+        },
+        {
+          "artist": "Slayyyter",
+          "score": 0.5
+        }
+      ]
+    },
+    "Tyla": {
+      "genre": [
+        {
+          "artist": "Alicia Keys",
+          "score": 0.5
+        },
+        {
+          "artist": "Anne-Marie",
+          "score": 0.5
+        },
+        {
+          "artist": "Charlie Puth",
+          "score": 0.5
+        },
+        {
+          "artist": "Janet Jackson",
+          "score": 0.5
+        },
+        {
+          "artist": "Ariana Grande",
+          "score": 0.4
+        }
+      ],
+      "network": [
+        {
+          "artist": "Maroon 5",
+          "score": 0.1111
+        },
+        {
+          "artist": "Justin Bieber",
+          "score": 0.0806
+        },
+        {
+          "artist": "J. Cole",
+          "score": 0.0789
+        },
+        {
+          "artist": "SZA",
+          "score": 0.0789
+        },
+        {
+          "artist": "Florence + the Machine",
+          "score": 0.0769
+        }
+      ],
+      "hybrid": [
+        {
+          "artist": "Janet Jackson",
+          "score": 0.2738
+        },
+        {
+          "artist": "Anne-Marie",
+          "score": 0.27
+        },
+        {
+          "artist": "Alicia Keys",
+          "score": 0.25
+        },
+        {
+          "artist": "Charlie Puth",
+          "score": 0.25
+        },
+        {
+          "artist": "Justin Bieber",
+          "score": 0.2403
+        }
+      ]
+    }
+  },
+  "limitations": "Descriptive comparison only; no relevance labels, popularity, acoustic or listener data. Hybrid requires both signals; graph is incomplete and contains unverified credits."
+}

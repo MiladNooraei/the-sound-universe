@@ -1,0 +1,417 @@
+{
+  "broad_threshold": "genre frequency >= 15% of frozen artists",
+  "broad_genres": [
+    {
+      "id": "http://www.wikidata.org/entity/Q11401",
+      "label": "hip-hop",
+      "count": 198
+    },
+    {
+      "id": "http://www.wikidata.org/entity/Q37073",
+      "label": "pop music",
+      "count": 211
+    },
+    {
+      "id": "http://www.wikidata.org/entity/Q850412",
+      "label": "contemporary r&b",
+      "count": 153
+    }
+  ],
+  "examples": {
+    "Ariana Grande": {
+      "genre_labels": [
+        "pop music",
+        "contemporary r&b",
+        "electronic dance music"
+      ],
+      "baseline_hybrid": [
+        "Justin Bieber",
+        "will.i.am",
+        "John Legend",
+        "Kelly Clarkson",
+        "Madison Beer"
+      ],
+      "refined_hybrid": [
+        "Justin Bieber",
+        "Paris Hilton",
+        "Madison Beer",
+        "Frankie Grande",
+        "John Powell"
+      ],
+      "refined_genre": [
+        "Justin Bieber",
+        "Paris Hilton",
+        "Madison Beer",
+        "will.i.am",
+        "Marshmello"
+      ],
+      "refined_network": [
+        "Frankie Grande",
+        "John Powell",
+        "MIKA",
+        "Stephen Schwartz",
+        "Victorious Cast"
+      ],
+      "refined_core": [
+        "Justin Bieber",
+        "Madison Beer",
+        "The Chainsmokers",
+        "Jessie J",
+        "Stevie Wonder"
+      ]
+    },
+    "Taylor Swift": {
+      "genre_labels": [
+        "pop music",
+        "country music"
+      ],
+      "baseline_hybrid": [
+        "John Paul White",
+        "ADÉLA",
+        "Beyoncé",
+        "Chris Stapleton",
+        "Tim McGraw"
+      ],
+      "refined_hybrid": [
+        "John Paul White",
+        "Sugarland",
+        "Tim McGraw",
+        "Keith Urban",
+        "Chris Stapleton"
+      ],
+      "refined_genre": [
+        "Beyoncé",
+        "Blake Shelton",
+        "Chris Stapleton",
+        "Dan + Shay",
+        "Dwight Yoakam"
+      ],
+      "refined_network": [
+        "The Civil Wars",
+        "John Paul White",
+        "Joy Williams",
+        "Big Red Machine",
+        "BOYS LIKE GIRLS"
+      ],
+      "refined_core": [
+        "Beyoncé",
+        "Florence + the Machine",
+        "Gracie Abrams",
+        "Zayn",
+        "Lana Del Rey"
+      ]
+    },
+    "Billie Eilish": {
+      "genre_labels": [
+        "electropop",
+        "indie pop",
+        "alternative pop"
+      ],
+      "baseline_hybrid": [
+        "Sia",
+        "Dove Cameron",
+        "Charlotte Day Wilson",
+        "Chrome Sparks",
+        "DJDS"
+      ],
+      "refined_hybrid": [
+        "Sia",
+        "ROSALÍA",
+        "Halsey",
+        "Tove Lo",
+        "Dove Cameron"
+      ],
+      "refined_genre": [
+        "Sia",
+        "Halsey",
+        "Tove Lo",
+        "Dove Cameron",
+        "Tate McRae"
+      ],
+      "refined_network": [
+        "ROSALÍA",
+        "Khalid"
+      ],
+      "refined_core": [
+        "Sia",
+        "Halsey",
+        "Tove Lo",
+        "Tate McRae",
+        "Khalid"
+      ]
+    },
+    "NF": {
+      "genre_labels": [
+        "hip-hop"
+      ],
+      "baseline_hybrid": [
+        "Emile Haynie",
+        "Hoodie Allen",
+        "Shaquille O’Neal",
+        "¡MAYDAY!",
+        "88‐Keys"
+      ],
+      "refined_hybrid": [
+        "Brady Schmitz",
+        "Brooke Griffith",
+        "Danielle Swift",
+        "tobyMac",
+        "Tommee Profitt"
+      ],
+      "refined_genre": [],
+      "refined_network": [
+        "Brady Schmitz",
+        "Brooke Griffith",
+        "Danielle Swift",
+        "tobyMac",
+        "Tommee Profitt"
+      ],
+      "refined_core": [
+        "James Arthur"
+      ]
+    },
+    "The Weeknd": {
+      "genre_labels": [
+        "electropop",
+        "pop music",
+        "alternative r&b"
+      ],
+      "baseline_hybrid": [
+        "Sabrina Claudio",
+        "Sia",
+        "Lily‐Rose Depp",
+        "Bulleez n Nerdz",
+        "Moses Sumney"
+      ],
+      "refined_hybrid": [
+        "Sabrina Claudio",
+        "Bulleez n Nerdz",
+        "Daniel Lopatin",
+        "Max B",
+        "Suzanna Son"
+      ],
+      "refined_genre": [
+        "Selena Gomez",
+        "Tinashe",
+        "Sabrina Claudio",
+        "BloodPop®",
+        "Steve Lacy"
+      ],
+      "refined_network": [
+        "Belly",
+        "Bulleez n Nerdz",
+        "Daniel Lopatin",
+        "Suzanna Son",
+        "The Northern Lights"
+      ],
+      "refined_core": [
+        "Daft Punk",
+        "Florence + the Machine",
+        "JENNIE",
+        "Swedish House Mafia",
+        "Selena Gomez"
+      ]
+    },
+    "Tame Impala": {
+      "genre_labels": [
+        "alternative rock",
+        "indie rock",
+        "psychedelic rock",
+        "psychedelic pop",
+        "dream pop",
+        "neo-psychedelia"
+      ],
+      "baseline_hybrid": [
+        "Oasis",
+        "Bootie Brown",
+        "Gorillaz",
+        "Arctic Monkeys",
+        "King Gizzard & the Lizard Wizard"
+      ],
+      "refined_hybrid": [
+        "Bootie Brown",
+        "Thundercat",
+        "Justice",
+        "Diana Ross",
+        "Theophilus London"
+      ],
+      "refined_genre": [
+        "Oasis",
+        "Cat Power",
+        "Lana Del Rey",
+        "girl in red",
+        "Arctic Monkeys"
+      ],
+      "refined_network": [
+        "Bootie Brown",
+        "King Gizzard & the Lizard Wizard",
+        "The Flaming Lips",
+        "Thundercat",
+        "Justice"
+      ],
+      "refined_core": [
+        "SZA",
+        "Gorillaz",
+        "Oasis",
+        "Lana Del Rey",
+        "Arctic Monkeys"
+      ]
+    },
+    "Alesso": {
+      "genre_labels": [
+        "house music"
+      ],
+      "baseline_hybrid": [
+        "Sebastian Ingrosso",
+        "Dirty South",
+        "MEDUZA",
+        "Jax Jones",
+        "Eliza Rose"
+      ],
+      "refined_hybrid": [
+        "Dirty South",
+        "CHEN",
+        "CORSAK",
+        "DANNA",
+        "Deniz Koyu"
+      ],
+      "refined_genre": [
+        "Dirty South",
+        "Eliza Rose",
+        "Jax Jones",
+        "Joel Corry",
+        "Lauren Flax"
+      ],
+      "refined_network": [
+        "CHEN",
+        "CORSAK",
+        "DANNA",
+        "Deniz Koyu",
+        "Dirty South"
+      ],
+      "refined_core": [
+        "OneRepublic",
+        "Zara Larsson",
+        "Martin Garrix",
+        "Katy Perry",
+        "Tove Lo"
+      ]
+    },
+    "Faouzia": {
+      "genre_labels": [
+        "pop music"
+      ],
+      "baseline_hybrid": [
+        "ADÉLA",
+        "Madison Love",
+        "Ryan Tedder",
+        "Jessie J",
+        "Alina Baraz"
+      ],
+      "refined_hybrid": [
+        "Kelly Clarkson",
+        "John Legend",
+        "David Guetta",
+        "Estelle",
+        "Kelly Rowland"
+      ],
+      "refined_genre": [],
+      "refined_network": [
+        "Kelly Clarkson",
+        "John Legend",
+        "David Guetta",
+        "Estelle",
+        "Kelly Rowland"
+      ],
+      "refined_core": [
+        "Kelly Clarkson",
+        "John Legend",
+        "David Guetta",
+        "Kid Cudi",
+        "Calvin Harris"
+      ]
+    },
+    "Slayyyter": {
+      "genre_labels": [
+        "pop music"
+      ],
+      "baseline_hybrid": [
+        "ADÉLA",
+        "Alina Baraz",
+        "ALMA",
+        "Armaan Malik",
+        "Band Aid 30"
+      ],
+      "refined_hybrid": [
+        "Tommy Genesis",
+        "Kesha"
+      ],
+      "refined_genre": [],
+      "refined_network": [
+        "Tommy Genesis",
+        "Kesha"
+      ],
+      "refined_core": [
+        "Kesha"
+      ]
+    },
+    "ADÉLA": {
+      "genre_labels": [
+        "pop music"
+      ],
+      "baseline_hybrid": [
+        "Alina Baraz",
+        "ALMA",
+        "Armaan Malik",
+        "Band Aid 30",
+        "benny blanco"
+      ],
+      "refined_hybrid": [],
+      "refined_genre": [],
+      "refined_network": [],
+      "refined_core": []
+    }
+  },
+  "genre_label_holdout_trials": 50,
+  "genre_label_holdout_hit_at_10": {
+    "baseline_genre": 0.48,
+    "genre_specific": 0.54
+  },
+  "recording_pair_holdout_trials": 30,
+  "recording_pair_holdout_hit_at_10": {
+    "baseline_genre": 0.03333333333333333,
+    "genre_specific": 0.06666666666666667,
+    "baseline_network": 0.0,
+    "network_normalized": 0.0,
+    "baseline_hybrid": 0.03333333333333333,
+    "hybrid_refined": 0.0
+  },
+  "genre_specific": {
+    "core_seeds_with_results": 122,
+    "mean_result_degree": 9.095833333333333,
+    "mean_genre_ids_in_top10": 20.0
+  },
+  "network_normalized": {
+    "core_seeds_with_results": 130,
+    "mean_result_degree": 8.853097345132744,
+    "mean_genre_ids_in_top10": 21.161538461538463
+  },
+  "hybrid_refined": {
+    "core_seeds_with_results": 136,
+    "mean_result_degree": 6.9977611940298505,
+    "mean_genre_ids_in_top10": 21.698529411764707
+  },
+  "hybrid_refined_core": {
+    "core_seeds_with_results": 136,
+    "mean_result_degree": 25.725075528700906,
+    "mean_genre_ids_in_top10": 29.419117647058822
+  },
+  "undiversified": {
+    "coverage": 136,
+    "mean_genre_ids_in_top10": 20.404411764705884
+  },
+  "diversified": {
+    "coverage": 136,
+    "mean_genre_ids_in_top10": 21.698529411764707
+  }
+}

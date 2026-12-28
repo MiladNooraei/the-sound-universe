@@ -1,0 +1,33 @@
+{
+  "frozen_at_utc": "2026-12-28T12:13:55.767536+00:00",
+  "source_snapshot": "MusicBrainz core 2026-12-26; Wikidata cache 2026-12-28",
+  "artist_count": 890,
+  "core_count": 137,
+  "files": {
+    "artists.json": {
+      "sha256": "6f0f97195ac86500ebcbc137fae4499527e3ba3cb2b0c194fe91879fd44cce19",
+      "bytes": 1247738
+    },
+    "edges.json": {
+      "sha256": "8863c1c775a4f5ba461b18c6b3f0a3f7719e85e7d8f0479016f106b407f8d1fb",
+      "bytes": 2782998
+    },
+    "release_groups.json": {
+      "sha256": "42a059ff266f2313b96232dd8d2bafcf425f62699145584fba25b01f3c711975",
+      "bytes": 32186901
+    },
+    "release_tracks.json": {
+      "sha256": "03079b8c72c4db9467edbae1229d3ea68719539789e7663e610ff942506e4083",
+      "bytes": 20750365
+    },
+    "relations.json": {
+      "sha256": "744acf03fa128681a74f4f4b7e790eba2cedc8623ec4ce20b9ba65352c100413",
+      "bytes": 12839875
+    },
+    "core_identity_status.json": {
+      "sha256": "7659fb5de7e4f19a8044ebae5cc4912df7e348014676169ac87307c36ffd599e",
+      "bytes": 41881
+    }
+  },
+  "policy": "Frozen acquisition snapshot; analytical artifacts are derived, and no new artists or listening data are added."
+}

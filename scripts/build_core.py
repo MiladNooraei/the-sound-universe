@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Build a compact, evidence-linked core graph from cached MusicBrainz responses."""
 import collections
+import hashlib
 import itertools
 import json
 import pathlib
 import urllib.parse
+import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CACHE = ROOT / 'data/cache/pilot'
@@ -13,13 +15,15 @@ EXCLUDE = {'Compilation', 'Live', 'Remix', 'DJ-mix', 'Mixtape/Street', 'Demo', '
 VARIOUS = '89ad4ac3-39f7-470e-963a-56509c546377'
 
 def main():
+    if (ROOT / 'data/frozen_manifest.json').exists():
+        raise SystemExit('The analytical dataset is frozen; the API-cache builder cannot overwrite it. See docs/musicbrainz_dump_extraction_report.md.')
     seeds = sum((json.loads((ROOT / x).read_text()) for x in ('data/pilot_artists.json', 'data/core_reviewed_additions.json')), [])
     core = {s['mbid']: s for s in seeds}
     by_seed_name = {s['name']: s['mbid'] for s in seeds}
     requested_names = list(dict.fromkeys(x.strip() for x in (ROOT / 'data/core_artists.txt').read_text().splitlines() if x.strip()))
     artists = {i: {'mbid': i, 'name': s['name'], 'core': True, 'profile_acquired': False} for i, s in core.items()}
     official = {r['release_group_mbid']: r['source'] for r in json.loads((ROOT / 'data/pilot_official_review.json').read_text())}
-    groups, membership, recordings, counts, candidates, coverage = {}, [], [], collections.Counter(), {}, {}
+    groups, membership, recordings, tracklists, counts, candidates, coverage = {}, [], [], {}, collections.Counter(), {}, {}
     for sidecar in sorted(CACHE.glob('*.url')):
         request = sidecar.read_text().splitlines()[0]
         parsed, file = urllib.parse.urlparse(request), sidecar.with_suffix('.json')
@@ -37,6 +41,11 @@ def main():
                     candidates.setdefault(other['id'], other)
                     counts[other['id']] += 1
                     membership.append((aid, other['id'], rel, request))
+        elif parsed.path.rstrip('/') == '/ws/2/release' and 'release-group' in params:
+            # One positively identified official release is sufficient; absence isn't a negative.
+            for release in data.get('releases', []):
+                if release.get('status') == 'Official' and release.get('id'):
+                    official.setdefault(params['release-group'][0], 'https://musicbrainz.org/release/' + release['id'])
         elif parsed.path.rstrip('/') == '/ws/2/release-group' and 'query' in params and 'status:official' in params['query'][0]:
             for g in data.get('release-groups', []):
                 official.setdefault(g['id'], request)
@@ -48,6 +57,15 @@ def main():
                 groups.setdefault(g['id'], (g, request))
         elif parsed.path.startswith('/ws/2/recording/') and isinstance(data, dict) and data.get('id'):
             recordings.append((data, request))
+        elif parsed.path.startswith('/ws/2/release/') and isinstance(data, dict) and data.get('id'):
+            for medium in data.get('media', []):
+                for track in medium.get('tracks', []):
+                    if not track.get('recording', {}).get('id'): continue
+                    key = (data['id'], medium.get('position'), track.get('position'), track.get('id'))
+                    tracklists[key] = {'release_mbid':data['id'], 'release_title':data.get('title'), 'release_status':data.get('status'),
+                        'medium_position':medium.get('position'), 'track_position':track.get('position'), 'track_mbid':track.get('id'),
+                        'track_title':track.get('title'), 'length_ms':track.get('length'),
+                        'recording_mbid':track['recording']['id'], 'source':request}
     releases, excluded = [], []
     for gid, (g, request) in sorted(groups.items()):
         has_various = any(isinstance(c, dict) and c.get('artist', {}).get('id') == VARIOUS for c in g.get('artist-credit', []))
@@ -75,6 +93,62 @@ def main():
     for aid in selected:
         a = candidates[aid]
         artists[aid] = {'mbid': aid, 'name': a.get('name'), 'type': a.get('type'), 'core': False, 'profile_acquired': False}
+    # Only unambiguous exact P434 matches are exported; failures remain distinct from no match.
+    wikidata = {}
+    for path in sorted((ROOT / 'data/cache/wikidata').glob('batch_*.json')):
+        batch = json.loads(path.read_text())
+        sidecar = CACHE / (hashlib.sha256(batch['source'].encode()).hexdigest() + '.url')
+        lines = sidecar.read_text().splitlines() if sidecar.exists() else []
+        retrieved_at = batch.get('retrieved_at') or (lines[1] if len(lines) > 1 else None)
+        for aid in batch['requested']:
+            wikidata[aid] = {'items': {}, 'source': batch['source'], 'retrieved_at': retrieved_at}
+        for binding in batch['results']['results']['bindings']:
+            aid = binding['mbid']['value']
+            if aid not in wikidata: continue
+            item = binding['item']['value']
+            genres = wikidata[aid]['items'].setdefault(item, {})
+            if 'genre' in binding:
+                label = binding.get('genreLabel', {}).get('value')
+                genres[binding['genre']['value']] = label
+    identity_labels = {}
+    for path in sorted((ROOT / 'data/cache/wikidata').glob('identity_[0-9]*.json')):
+        identity_labels.update(json.loads(path.read_text())['results'].get('entities', {}))
+    review_path = ROOT / 'data/wikidata_identity_review.json'
+    identity_review = {r['mbid']: r for r in json.loads(review_path.read_text())['artists']} if review_path.exists() else {}
+    overrides_path = ROOT / 'data/wikidata_identity_overrides.json'
+    overrides = {r['mbid']: r for r in json.loads(overrides_path.read_text())} if overrides_path.exists() else {}
+    def name_key(value):
+        return ''.join(ch for ch in unicodedata.normalize('NFKC', value).casefold() if ch.isalnum())
+    for aid, artist in artists.items():
+        row = wikidata.get(aid)
+        artist['genre_status'] = 'pending' if row is None else ('unmatched' if not row['items'] else 'ambiguous' if len(row['items']) > 1 else 'matched')
+        if artist['genre_status'] == 'ambiguous' and aid in overrides and overrides[aid]['wikidata_item'] in row['items']:
+            artist['genre_status'] = 'matched_reviewed'
+            artist['wikidata_override'] = overrides[aid]
+        artist['genres'] = []
+        if artist['genre_status'] in ('matched', 'matched_reviewed'):
+            item = overrides[aid]['wikidata_item'] if artist['genre_status'] == 'matched_reviewed' else next(iter(row['items']))
+            genres = row['items'][item]
+            artist['wikidata_item'] = item
+            artist['genre_retrieved_at'] = row['retrieved_at']
+            entity = identity_labels.get(item.rsplit('/', 1)[-1])
+            if artist['core']:
+                if entity:
+                    label = entity.get('labels', {}).get('en', {}).get('value')
+                    aliases = [x['value'] for x in entity.get('aliases', {}).get('en', [])]
+                    artist['wikidata_label'] = label
+                    names = ([label] if label else []) + aliases
+                    artist['wikidata_identity_check'] = ('label_or_alias_unavailable' if not names else 'label_or_alias_match' if name_key(artist['name']) in {name_key(x) for x in names} else 'review_name_difference')
+                else:
+                    artist['wikidata_identity_check'] = 'label_check_pending'
+                if aid in identity_review:
+                    review = identity_review[aid]
+                    artist['wikidata_identity_review'] = {'status': review['status'], 'labels': review['labels'],
+                        'aliases': review['aliases'], 'source': review['source']}
+            for gid, label in sorted(genres.items()):
+                artist['genres'].append({'id': gid, 'original_label': label,
+                    'normalized_label': ' '.join(unicodedata.normalize('NFKC', label).casefold().split()) if label else None,
+                    'source': item, 'source_property': 'P136'})
     edges = {}
     for r in releases:
         relevant = sorted({c['mbid'] for c in r['artist_credit'] if c['mbid'] in artists})
@@ -120,6 +194,9 @@ def main():
                'excluded_groups': len(excluded), 'nodes': len(artists), 'peripheral_nodes': len(selected),
                'edges_by_type': dict(collections.Counter(e['type'] for e in edge_list)),
                'components': len(components), 'largest_component': max(components, default=0)}
+    metrics['genre_coverage'] = {scope: {'total': len(rows), 'with_genres': sum(bool(a['genres']) for a in rows),
+        'status': dict(collections.Counter(a['genre_status'] for a in rows))}
+        for scope, rows in [('core', [a for a in artists.values() if a['core']]), ('peripheral', [a for a in artists.values() if not a['core']])]}
     def complete(aid):
         cov = coverage.get(aid)
         if not cov or cov['reported'] is None:
@@ -135,7 +212,7 @@ def main():
                    'release_groups_complete': complete(by_seed_name[name]) if name in by_seed_name else False}
                   for name in requested_names]
     OUT.mkdir(parents=True, exist_ok=True)
-    for filename, data in [('core_identity_status', identities), ('artists', list(artists.values())), ('release_groups', releases), ('excluded_groups', excluded), ('edges', edge_list), ('metrics', metrics)]:
+    for filename, data in [('core_identity_status', identities), ('artists', list(artists.values())), ('release_groups', releases), ('excluded_groups', excluded), ('edges', edge_list), ('release_tracks', list(tracklists.values())), ('metrics', metrics)]:
         (OUT / (filename + '.json')).write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n')
     print(json.dumps(metrics, indent=2))
 

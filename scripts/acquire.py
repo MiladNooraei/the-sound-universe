@@ -2,6 +2,7 @@
 """Acquire the reviewed 15-artist pilot; raw responses stay in the local cache."""
 import argparse
 import datetime
+import email.utils
 import hashlib
 import json
 import pathlib
@@ -53,9 +54,19 @@ class Client:
                     break
                 if attempt + 1 < self.max_attempts:
                     retry = error.headers.get('Retry-After', '') if isinstance(error, urllib.error.HTTPError) else ''
-                    if retry.isdigit() and int(retry) > 20:
+                    delay = int(retry) if retry.isdigit() else 0
+                    if retry and not retry.isdigit():
+                        try:
+                            retry_at = email.utils.parsedate_to_datetime(retry)
+                            if retry_at.tzinfo is None:
+                                retry_at = retry_at.replace(tzinfo=datetime.timezone.utc)
+                            delay = max(0, (retry_at - datetime.datetime.now(datetime.timezone.utc)).total_seconds())
+                        except (AttributeError, TypeError, ValueError, OverflowError):
+                            # A malformed server directive cannot be safely honored.
+                            break
+                    if delay > 20:
                         break
-                    time.sleep(max(2 ** attempt, int(retry) if retry.isdigit() else 0))
+                    time.sleep(max(2 ** attempt, delay))
         self.failures.append(url)
         return None
 
