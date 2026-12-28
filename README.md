@@ -97,4 +97,4 @@ Run `npm run build` from `web/` for a production build. See the [frontend README
 
 For me, this project is a way to bring two things I enjoy together: the feeling of finding music that surprises me, and the curiosity to understand the connections behind it. I hope it gives you a reason to follow a new path through the music you love.
 
-**[Explore the universe ↗](https://miladnooraei.github.io/the-sound-universe/)** · **[Visit my portfolio ↗](https://miladnooraei.github.io/milad-portfolio/)**
+**[Explore the universe ↗](https://miladnooraei.github.io/the-sound-universe/)**
