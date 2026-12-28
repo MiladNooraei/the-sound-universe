@@ -4,6 +4,6 @@ The Sound Universe is a planned interactive music discovery website exploring th
 
 ## Current status
 
-Early data exploration is underway. Dataset acquisition is **incomplete**: the proposed artist list has not been validated against MusicBrainz, and the small pilot was blocked by a MusicBrainz service error. The acquisition script currently retrieves search candidates only; it does not yet collect the full pilot metadata. No frontend or production model has been built.
+Data acquisition is **incomplete**: all 137 core artist IDs have been reviewed against MusicBrainz artist pages, while profiles and release-group pages are still being acquired. A local, evidence-linked graph is available for review. MusicBrainz service errors interrupted acquisition, and redistribution terms for ListenBrainz-derived similarity remain unconfirmed. No frontend or production model has been built.
 
 See [project scope](docs/project_scope.md), [data feasibility](docs/data_feasibility.md), and the [acquisition report](docs/data_acquisition_report.md) for details and open questions. Raw datasets and local caches are excluded from version control.

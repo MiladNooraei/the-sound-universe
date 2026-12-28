@@ -1,0 +1,3378 @@
+[
+  {
+    "mbid": "000d0202-4b53-4e5a-ba4a-ecaded0ff591",
+    "title": "Come Closer",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-03-30",
+    "artist_credit": [
+      {
+        "mbid": "efc5d365-a448-4e2f-9b5f-4a7c84be725c",
+        "name": "Wizkid",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "00292009-9c43-4c92-9262-88e95a4774a4",
+    "title": "Toosie Slide",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-04-03",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "01a2980a-a29a-4c61-afb6-273ffa3d10a1",
+    "title": "Honest",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2022-04-29",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "a0723a3c-4135-438e-85c5-012712144ede",
+        "name": "Don Toliver",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "02a544b3-0459-42c7-bd9c-047162e7b67a",
+    "title": "HIT ME HARD AND SOFT",
+    "primary_type": "Album",
+    "secondary_types": [],
+    "first_release_date": "2024-05-17",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "0492ab4a-916f-45e3-92ed-1d2cc6052292",
+    "title": "9AM in Dallas",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2010-06-15",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "04de5d0b-1e38-4890-93a3-34bc5fdda4dc",
+    "title": "Peaches",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-03-23",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "b46e298d-d3a5-4695-a03e-63e8c523b23e",
+        "name": "Daniel Caesar",
+        "joinphrase": " and "
+      },
+      {
+        "mbid": "ad322b8b-31b2-437d-8fd8-1af13c1d7b91",
+        "name": "Giveon",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "06a4d84c-7489-4c35-9ede-b685b56ea074",
+    "title": "Monster",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-11-17",
+    "artist_credit": [
+      {
+        "mbid": "b7d92248-97e3-4450-8057-6fe06738f735",
+        "name": "Shawn Mendes",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=b7d92248-97e3-4450-8057-6fe06738f735&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "06be283d-939a-4fbb-a92d-d3428d4a1b67",
+    "title": "All Me",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-08-01",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "06c74f2f-e1ee-4c32-aee0-3bbbbb02bd11",
+    "title": "Rain on Me",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-05-22",
+    "artist_credit": [
+      {
+        "mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+        "name": "Lady Gaga",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+        "name": "Ariana Grande",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=650e7db6-b795-4eb5-a702-5ea2fc46c848&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/release-group/06c74f2f-e1ee-4c32-aee0-3bbbbb02bd11"
+  },
+  {
+    "mbid": "072dc822-de02-4fe9-b8bc-dbe1e1158fc8",
+    "title": "when the party’s over",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-10-17",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "076dad85-e62f-46fc-9dda-87f73a2ed48b",
+    "title": "Controlla",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-07-07",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "07c7c6fa-c9bb-46ba-a23e-3515960ce42b",
+    "title": "Laugh Now Cry Later",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-08-14",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "c9cd225b-4883-428e-82c2-73e0b6282fb6",
+        "name": "Lil Durk",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "0836a391-c75e-485f-95dc-f6edc0f954ca",
+    "title": "Jodeci Freestyle",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-06-22",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "875203e1-8e58-4b86-8dcb-7190faf411c5",
+        "name": "J. Cole",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "084bc8bb-e00e-4082-875f-017eb8ce6618",
+    "title": "Private Landing",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2023-02-23",
+    "artist_credit": [
+      {
+        "mbid": "a0723a3c-4135-438e-85c5-012712144ede",
+        "name": "Don Toliver",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+        "name": "Future",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "0acec93e-5cdd-4038-8086-69fa91aca4aa",
+    "title": "bellyache",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-02-24",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "0c2d7919-b691-429c-9ad7-ee39d66dd4b1",
+    "title": "The Motion",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-06-22",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "0c78e69e-172e-40f8-9585-9abb1624059d",
+    "title": "I’m Still Fly",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-07-12",
+    "artist_credit": [
+      {
+        "mbid": "daa54f30-120c-4edc-9a61-5f740397dd2f",
+        "name": "Page",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "0e086765-fd37-44ef-ba0e-b687b9352490",
+    "title": "COPYCAT",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-07-14",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "0ed009c5-2b46-4996-9bb0-8223231b3fda",
+    "title": "Turn to You (Mother’s Day Dedication)",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-05-11",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "10d7a36b-01e1-4c3c-a0b0-415f9965a3e4",
+    "title": "Six Feet Under",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-06-23",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "11db804b-597c-4600-9088-d4aa8273fccd",
+    "title": "The Motto / Make Me Proud",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-01-01",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "1372738e-7bb2-4849-8811-03560a24ff6a",
+    "title": "Lolly",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-09-17",
+    "artist_credit": [
+      {
+        "mbid": "5e7ac01f-0a87-4df6-abf3-31a6acb33633",
+        "name": "Maejor Ali",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "c45d161f-83ce-4464-ba41-44202e6916d9",
+        "name": "Juicy J",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "14aaf0a8-b9b0-42d0-b15f-9f17b90c4ea5",
+    "title": "Started From the Bottom",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-01-01",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "157c439b-44b1-4368-b24f-2a5253e0b329",
+    "title": "LOYAL",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-11-22",
+    "artist_credit": [
+      {
+        "mbid": "f23ef341-33bd-47c1-b83c-846a78581f05",
+        "name": "PARTYNEXTDOOR",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "15fbd61c-1600-48f8-9f57-c6886e7d028f",
+    "title": "fortnite battle pass",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2022-08-17",
+    "artist_credit": [
+      {
+        "mbid": "25c777c9-fc89-4b13-8a20-5b37ddeae079",
+        "name": "lil catgirl",
+        "joinphrase": " ft. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "16c739e1-18ed-4b9e-a944-6c40bc58f68c",
+    "title": "To the Max",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-06-05",
+    "artist_credit": [
+      {
+        "mbid": "081a2d60-9791-4e05-a075-f1890355eeee",
+        "name": "DJ Khaled",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "182c65c6-5852-4443-b5e4-8eeabd6db097",
+    "title": "WHEN I WAS OLDER",
+    "primary_type": "Single",
+    "secondary_types": [
+      "Soundtrack"
+    ],
+    "first_release_date": "2019-01-09",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "1ae2cbbf-bdde-419c-b755-cc7768b931a7",
+    "title": "my boy",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-07-28",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "1af7d507-5d64-4417-80c8-0fd822927b20",
+    "title": "Moment 4 Life",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2010-12-07",
+    "artist_credit": [
+      {
+        "mbid": "1036b808-f58c-4a3e-b461-a2c4492ecf1b",
+        "name": "Nicki Minaj",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "1e02d6ac-8ce1-4dcc-a8ce-8e53cf74cbd5",
+    "title": "I’m the One",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-04-28",
+    "artist_credit": [
+      {
+        "mbid": "081a2d60-9791-4e05-a075-f1890355eeee",
+        "name": "DJ Khaled",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "6143403a-df6c-429e-8ee6-ef869896b0da",
+        "name": "Quavo",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "373a4c98-a46b-48e4-86ec-f6ca65b4f438",
+        "name": "Chance the Rapper",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "21991306-db33-4cb1-a722-801b2e310401",
+    "title": "No Time to Die",
+    "primary_type": "Single",
+    "secondary_types": [
+      "Soundtrack"
+    ],
+    "first_release_date": "2020-02-13",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "23b1eb99-9a2e-42da-97c3-71415326a15c",
+    "title": "Only You Freestyle",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-07-20",
+    "artist_credit": [
+      {
+        "mbid": "2e2c71a6-1ac8-4442-ba00-c4dea71abd64",
+        "name": "Headie One",
+        "joinphrase": " × "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "23ce7ec0-d767-4fb2-8a22-a8613a8243dc",
+    "title": "you should see me in a crown",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-07-20",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "261ec9bf-f07b-45bb-865a-c293724918ea",
+    "title": "No Frauds",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-03-10",
+    "artist_credit": [
+      {
+        "mbid": "1036b808-f58c-4a3e-b461-a2c4492ecf1b",
+        "name": "Nicki Minaj",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "26bf5b5c-363e-40a6-9ec6-92f5df8901e9",
+    "title": "Let Me Love You",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-08-15",
+    "artist_credit": [
+      {
+        "mbid": "31445b1e-96f3-4c7f-84ec-dd02e647e690",
+        "name": "DJ Snake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "27b70c70-0bf4-485e-aa71-7168aaf36adc",
+    "title": "my future",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-07-30",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "2811a209-053e-4c1c-b8c0-8173ba165ad1",
+    "title": "Love Me",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-01-18",
+    "artist_credit": [
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+        "name": "Future",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "291dc698-69c2-4a4a-8ce5-a62aaed8e404",
+    "title": "MELTDOWN",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2023-07-27",
+    "artist_credit": [
+      {
+        "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+        "name": "Travis Scott",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "2f342560-a040-4b79-9dbc-6844f0bfebcb",
+    "title": "Yes Indeed",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-05-15",
+    "artist_credit": [
+      {
+        "mbid": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+        "name": "Lil Baby",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "31cb3db2-e7a2-4029-ba9b-a90a626fa27b",
+    "title": "Round of Applause",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-10-14",
+    "artist_credit": [
+      {
+        "mbid": "59eda569-b380-4958-b98c-051d1667b3e1",
+        "name": "Waka Flocka Flame",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "32720ec6-2d5a-41af-a8c4-d7c8d72bb79c",
+    "title": "Passionfruit",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-03-28",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "333a6595-4b3b-47e1-bd8c-211247a62977",
+    "title": "TWIST & TURN",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-08-06",
+    "artist_credit": [
+      {
+        "mbid": "d7641934-7dfb-49ea-b948-da0b12816b12",
+        "name": "Popcaan",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "f23ef341-33bd-47c1-b83c-846a78581f05",
+        "name": "PARTYNEXTDOOR",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "3395c08e-c810-4983-b02d-4bb31301fdef",
+    "title": "watch",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-06-29",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "349cd353-a4b9-485d-a48a-c4e4d48f4499",
+    "title": "No Brainer",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-07-27",
+    "artist_credit": [
+      {
+        "mbid": "081a2d60-9791-4e05-a075-f1890355eeee",
+        "name": "DJ Khaled",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "373a4c98-a46b-48e4-86ec-f6ca65b4f438",
+        "name": "Chance the Rapper",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "6143403a-df6c-429e-8ee6-ef869896b0da",
+        "name": "Quavo",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "368c56c7-6970-4035-b6cc-722596082d97",
+    "title": "In My Feelings",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-07-10",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "38a2f712-00ae-456c-9562-055ea897aed2",
+    "title": "#thatPOWER",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-03-18",
+    "artist_credit": [
+      {
+        "mbid": "d574c9bd-46f6-440a-8d6a-8412a283eeb1",
+        "name": "will.i.am",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "3a84db7d-480f-4f49-99b5-ff3150fcde47",
+    "title": "Anyone",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-01-01",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "3ac5236a-3bd8-44c6-ab60-69b013594ae6",
+    "title": "Happier Than Ever",
+    "primary_type": "Album",
+    "secondary_types": [],
+    "first_release_date": "2021-07-30",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "3eb87a41-e4e1-4db9-b307-7a5129bf6d46",
+    "title": "Fancy",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2010",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "406e4a2d-d632-40bc-8119-78f895a3f3c1",
+    "title": "dont smile at me",
+    "primary_type": "EP",
+    "secondary_types": [],
+    "first_release_date": "2017-08-11",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4199fddf-d413-4b80-a2e6-ed7e7ebfb41f",
+    "title": "Who Told You",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2023-06-08",
+    "artist_credit": [
+      {
+        "mbid": "eca85dd0-f1fb-4e83-8c47-61403f479254",
+        "name": "J Hus",
+        "joinphrase": " ft. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "419eaf17-fff2-4461-9133-62a0366eb48f",
+    "title": "Don’t Go",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-08-20",
+    "artist_credit": [
+      {
+        "mbid": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "name": "Skrillex",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "a0723a3c-4135-438e-85c5-012712144ede",
+        "name": "Don Toliver",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4335c2c2-dfc0-4f82-9e5a-47b0fdb26330",
+    "title": "Die in Your Arms",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-05-29",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4509b77b-3058-4a46-84ca-b0c34d2c0d1d",
+    "title": "Marvins Room",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-07-22",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "455ef6ca-545c-47b7-969e-8d213541d8c0",
+    "title": "She Will",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-08-16",
+    "artist_credit": [
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "459c5b69-c50e-4f79-a183-49c00dc0387d",
+    "title": "Duppy Freestyle",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-05-24",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "48b2eb04-3f63-49b1-8857-fec64ab65618",
+    "title": "Cold Water",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-07-22",
+    "artist_credit": [
+      {
+        "mbid": "75be165a-ad83-4d12-bd28-f589a15c479f",
+        "name": "Major Lazer",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "3ab2ee23-1c2f-458c-9c8c-ca4844729120",
+        "name": "MØ",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4906f293-e7a2-4f95-a759-6df70611f20e",
+    "title": "100 GIGS",
+    "primary_type": "EP",
+    "secondary_types": [],
+    "first_release_date": "2024-08-10",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "49c8d20c-2d48-4826-bf83-ab372e8fc3bf",
+    "title": "Big Amount",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-09-23",
+    "artist_credit": [
+      {
+        "mbid": "dff0d392-4cd5-4052-9fbb-f485df3891e5",
+        "name": "2 Chainz",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "49dbb1d9-a4ae-4e25-8715-e9c3aaa7501e",
+    "title": "The Zone",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-11-16",
+    "artist_credit": [
+      {
+        "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+        "name": "The Weeknd",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=c8b03190-306c-4120-bb0b-6f2ebfc06ea9&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4a8e2445-11b9-4c29-a186-24ba70bbab1a",
+    "title": "Trust Issues",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-06-21",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4ad12bc7-797a-475e-9830-fb35bca66fc5",
+    "title": "So Far Gone",
+    "primary_type": "EP",
+    "secondary_types": [],
+    "first_release_date": "2009-09-15",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4d135ef9-ba68-42a6-adbd-93747a4a8404",
+    "title": "Amen",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-06-19",
+    "artist_credit": [
+      {
+        "mbid": "31bcadcc-e1da-4cad-bec8-2f4f1d41b095",
+        "name": "Meek Mill",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4e2a47ce-1bca-4eba-8b88-6f5331eac114",
+    "title": "Hold Tight",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-10-21",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4f2b1c26-6eb9-4ad7-8c8a-df965deed1aa",
+    "title": "2U",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-06-09",
+    "artist_credit": [
+      {
+        "mbid": "302bd7b9-d012-4360-897a-93b00c855680",
+        "name": "David Guetta",
+        "joinphrase": " ft. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4f978049-fe78-43da-a56b-11c591ff919e",
+    "title": "MIA",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-10-11",
+    "artist_credit": [
+      {
+        "mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+        "name": "Bad Bunny",
+        "joinphrase": " ft. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "4ff7edde-7de8-417f-8ec5-35dcc87fc9cb",
+    "title": "No Guidance",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-06-08",
+    "artist_credit": [
+      {
+        "mbid": "c234fa42-e6a6-443e-937e-2f4b073538a3",
+        "name": "Chris Brown",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "52a960e4-f5a9-4d70-b9d2-7f98734d6b7e",
+    "title": "Ocean Eyes",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2015-11-19",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "573acef0-a849-433c-af62-4018f6385039",
+    "title": "Wandered to LA",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-12-03",
+    "artist_credit": [
+      {
+        "mbid": "4e4ebde4-0c56-4dec-844b-6c73adcdd92d",
+        "name": "Juice WRLD",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "5f99d2c1-2183-484d-9dd9-ee47040a5b34",
+    "title": "party favor",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-04-21",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "604befab-2f2f-4755-8b89-bc3d303bd7c5",
+    "title": "I’m on One",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-05-20",
+    "artist_credit": [
+      {
+        "mbid": "081a2d60-9791-4e05-a075-f1890355eeee",
+        "name": "DJ Khaled",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "13bcb2bb-db37-4397-baf5-e0f085be2d64",
+        "name": "Rick Ross",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "60d1c6ed-e236-4c5a-94bc-403ba7c4fefb",
+    "title": "What Was I Made For?",
+    "primary_type": "Single",
+    "secondary_types": [
+      "Soundtrack"
+    ],
+    "first_release_date": "2023-07-13",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "61221f03-d884-4d27-a0e7-1c2be5c2717b",
+    "title": "Fake Love",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-11-04",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "626d569f-adaf-4fff-a326-9adc0158a01f",
+    "title": "One Dance",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-04-05",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "efc5d365-a448-4e2f-9b5f-4a7c84be725c",
+        "name": "WizKid",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "b1cfbd77-bda6-4de8-a344-eb2f26c4f1ef",
+        "name": "Kyla",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "65c6c262-ba51-4530-9656-41bfb9d063e6",
+    "title": "Tony Montana",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-07-07",
+    "artist_credit": [
+      {
+        "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+        "name": "Future",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "66192c1e-7e5a-4d1e-bba0-4adc498dbdc9",
+    "title": "We in This 1.5",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-09-04",
+    "artist_credit": [
+      {
+        "mbid": "de23d637-20df-4b15-ae63-263dd5a34f10",
+        "name": "DJ Drama",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+        "name": "Future",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "68807a74-c9a5-42dc-853b-373b6d84fdf6",
+    "title": "Diplomatic Immunity",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-01-20",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "689988db-3ffa-4085-926e-3ec4d02c8b69",
+    "title": "Charged Up",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2015-07-30",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "69586bc8-c727-41f6-a78f-520d6d328c8b",
+    "title": "Waiting to exhale",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2025-04-06",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "6cacf25c-1817-44cc-8f99-5915a57786b0",
+    "title": "Girls Love Beyoncé",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-04-16",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "4e481ad9-aa5d-4a1a-b2fc-444c0ad48b7e",
+        "name": "James Fauntleroy",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "6db7f6d4-38c3-4d90-96f7-4e777797b7a4",
+    "title": "Over",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2010-03-08",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "6eb36b74-7e38-405a-8b70-48659d8a59fd",
+    "title": "Seeing Green",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-05-18",
+    "artist_credit": [
+      {
+        "mbid": "1036b808-f58c-4a3e-b461-a2c4492ecf1b",
+        "name": "Nicki Minaj",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "6ed5dffb-fe64-40ea-ab01-4a1741969ff1",
+    "title": "hotline bling",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-06-29",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "705de234-0a7d-47aa-8792-b49091d44ef7",
+    "title": "Lo vas a olvidar",
+    "primary_type": "Single",
+    "secondary_types": [
+      "Soundtrack"
+    ],
+    "first_release_date": "2021-01-21",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": " | "
+      },
+      {
+        "mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
+        "name": "ROSALÍA",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "72375978-a9a1-4254-b957-85565c716b7e",
+    "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+    "primary_type": "Album",
+    "secondary_types": [],
+    "first_release_date": "2019-03-29",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "74264ede-bd10-4ca1-a382-d834e2339ace",
+    "title": "Holy",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-09-18",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "373a4c98-a46b-48e4-86ec-f6ca65b4f438",
+        "name": "Chance the Rapper",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "79cc6a2c-c7a8-4d13-8b85-0d60876b2ab4",
+    "title": "Wait for a Minute",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-10-22",
+    "artist_credit": [
+      {
+        "mbid": "ce09ea31-3d4a-4487-a797-e315175457a0",
+        "name": "Tyga",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "7b391d8e-d23d-4e5e-b8e8-b2907ed91be1",
+    "title": "Confident",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-08-09",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "373a4c98-a46b-48e4-86ec-f6ca65b4f438",
+        "name": "Chance the Rapper",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "7cab7bb5-f579-41b1-95ff-437d1b6484e4",
+    "title": "idontwannabeyouanymore",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-07-21",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "82d89cd6-0f1e-49f0-a447-addda798f047",
+    "title": "DOG HOUSE",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2025-09-09",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "f4e4a8c2-4ee8-42eb-9c6a-0c21a06097a6",
+        "name": "Julia Wolf",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "9e6a6a2f-f696-4cc0-87f1-e4f712e46802",
+        "name": "Yeat",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "83a4bd1f-b5c3-4604-9132-38c1d1d75583",
+    "title": "One Kiss",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-04-06",
+    "artist_credit": [
+      {
+        "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
+        "name": "Calvin Harris",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "name": "Dua Lipa",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/release-group/83a4bd1f-b5c3-4604-9132-38c1d1d75583"
+  },
+  {
+    "mbid": "84414930-8b82-4d19-8cd8-fcdc90297516",
+    "title": "Deja Vu",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-09-09",
+    "artist_credit": [
+      {
+        "mbid": "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19",
+        "name": "Post Malone",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "85cbcc0b-f7f7-4da1-b0cf-13fa90aa7c5e",
+    "title": "You’re Mines Still",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-10-14",
+    "artist_credit": [
+      {
+        "mbid": "77ad266b-a3f4-4014-bc9e-ea8461d80632",
+        "name": "Yung Bleu",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "866674da-d46a-43d5-aae2-bb3a25070faf",
+    "title": "Freedom.",
+    "primary_type": "EP",
+    "secondary_types": [],
+    "first_release_date": "2021-04-04",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "89743b66-5c8d-4c50-8dd4-aa6daa0f51fa",
+    "title": "I Feel Funny",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2022-04-27",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "8a6e4fcb-5444-4962-91ec-c79cfb20d2a7",
+    "title": "bad guy (Tiësto's Big Room Remix)",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-04-26",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "8b548ad3-dfe4-4413-a798-2a111a487698",
+    "title": "Lost Cause",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-06-02",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "8f07c603-bebe-4c54-aeac-c7bed5a345bd",
+    "title": "all the good girls go to hell",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-09-04",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "916d9148-7d23-4f84-99b9-175211bd1551",
+    "title": "My World",
+    "primary_type": "EP",
+    "secondary_types": [],
+    "first_release_date": "2009-11-13",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "93e7b393-7b75-4a42-9626-01b499fd9523",
+    "title": "Hotline Bling",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2015-07-31",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "96568c3d-2607-4f94-9765-63b7051081b9",
+    "title": "Bored",
+    "primary_type": "Single",
+    "secondary_types": [
+      "Soundtrack"
+    ],
+    "first_release_date": "2017-03-24",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "970c067d-53af-4ae2-b866-dcf643f9589c",
+    "title": "Get Me",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-01-28",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "3260ce89-5eb0-4c6a-89c7-379c0dfc2ab9",
+        "name": "Kehlani",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "979c4a2c-9da7-46a0-87a1-757dd644e2ef",
+    "title": "All Bad",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-11-11",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "9e29849f-8da8-4e3c-8287-9d86dda6fbf3",
+    "title": "Guitar Songs",
+    "primary_type": "EP",
+    "secondary_types": [],
+    "first_release_date": "2022-07-21",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "9e506fa8-56e7-4eac-b1d8-dee92e21aab6",
+    "title": "Know Bout Me",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-11-22",
+    "artist_credit": [
+      {
+        "mbid": "daa09819-5da5-4c7a-8bef-eb372bb27ff1",
+        "name": "Timbaland",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAY Z",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "4e481ad9-aa5d-4a1a-b2fc-444c0ad48b7e",
+        "name": "James Fauntleroy",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "9e536603-7a60-432d-bc52-423ef25d20cd",
+    "title": "Behind Barz",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-09-13",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a101e74c-a54f-4b90-bec7-d8e3b4d627c9",
+    "title": "bad guy",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-03-29",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a31ce4b2-48a7-45ec-8348-80e7838f919a",
+    "title": "Wasting Time",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-07-01",
+    "artist_credit": [
+      {
+        "mbid": "201412c6-7ced-472b-87a9-9259ec3c07d3",
+        "name": "Brent Faiyaz",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a5c3181b-a9d0-4512-b8db-9fedaa431ac3",
+    "title": "Over the Top",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-07-23",
+    "artist_credit": [
+      {
+        "mbid": "f1de5f9e-7f58-4834-b584-6d91f19210bb",
+        "name": "Smiley",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a643481a-75d6-401c-a589-3573620bdb2c",
+    "title": "Way 2 Sexy",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-09-03",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+        "name": "Future",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+        "name": "Young Thug",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a6cc05a7-6525-4fcf-ba53-e03e3bbda678",
+    "title": "Pray",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2010-12-03",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a6fffe16-26b8-459c-8fcb-2bfcd66a9fe6",
+    "title": "Ya Hit",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2026-11-06",
+    "artist_credit": [
+      {
+        "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+        "name": "Future",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+        "name": "Travis Scott",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "ed411d15-00f4-4e56-b264-94e0d2f64ffe",
+        "name": "Loe Shimmy",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a7fadeea-a47e-4aa5-89f0-34968888d7b7",
+    "title": "Bigger Than You",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-06-15",
+    "artist_credit": [
+      {
+        "mbid": "dff0d392-4cd5-4052-9fbb-f485df3891e5",
+        "name": "2 Chainz",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "6143403a-df6c-429e-8ee6-ef869896b0da",
+        "name": "Quavo",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a8efafac-7cea-4ccf-889e-60d08a7eadb5",
+    "title": "BIRDS OF A FEATHER",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2024-09-28",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "a939393e-b551-487a-b879-76c60a006f8f",
+    "title": "What Did I Miss?",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2025-07-05",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "aad2617a-0d8d-4ab0-bd1b-67a6fbba3eca",
+    "title": "Days in the East",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2014-04-03",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "ab424192-edf3-42b1-a28b-95755049ba85",
+    "title": "Headlines",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-01-01",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "abde573a-a8ee-4ccd-87b3-602e566c56d3",
+    "title": "bury a friend",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-01-30",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "ad895ed9-b28c-49b0-9ae2-ffac63d97f7c",
+    "title": "As Long as You Love Me",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-06-11",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "942a9807-9c1a-4a0e-a285-1fde2c5be9d1",
+        "name": "Big Sean",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "ae84e41d-fa33-446d-9014-2841fc422731",
+    "title": "When To Say When",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-03-01",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "af00b7c0-c8cc-4793-9022-c99e25c0be43",
+    "title": "up at night",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2022-03-31",
+    "artist_credit": [
+      {
+        "mbid": "3260ce89-5eb0-4c6a-89c7-379c0dfc2ab9",
+        "name": "Kehlani",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "b03e285a-4e2d-4d03-b763-1244d7210d9c",
+    "title": "STAYING ALIVE",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2022-08-05",
+    "artist_credit": [
+      {
+        "mbid": "081a2d60-9791-4e05-a075-f1890355eeee",
+        "name": "DJ Khaled",
+        "joinphrase": " ft. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+        "name": "Lil Baby",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "b63d31fa-3d82-4442-a666-fd10afc641fb",
+    "title": "Scary Hours 2",
+    "primary_type": "EP",
+    "secondary_types": [],
+    "first_release_date": "2021-03-05",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "b7de94cb-43dd-4fe1-bf85-d5a2a166cc4e",
+    "title": "Signs",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-06-23",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "b88ff827-46ad-49dc-8cdf-a814c78a82e9",
+    "title": "Therefore I Am",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-11-12",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "b9709020-6368-4e5a-81ff-614b79c80b45",
+    "title": "Yummy",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-01-03",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "bae248fc-c703-4e20-8cac-0cf1479e2343",
+    "title": "How About Now",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2014",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "bba60dcf-6c79-4939-8140-b6fa9a19d429",
+    "title": "Beautiful Love (Free Fire)",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2022-08-30",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "bd415c44-8810-4044-b616-18e3c244b346",
+    "title": "SICKO MODE",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-10-19",
+    "artist_credit": [
+      {
+        "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+        "name": "Travis Scott",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "be5302fa-df85-4c5a-a450-b379602bcbaf",
+    "title": "Pop That",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-06-12",
+    "artist_credit": [
+      {
+        "mbid": "45dc5f07-6609-4760-a933-8c9e0f858d05",
+        "name": "French Montana",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "13bcb2bb-db37-4397-baf5-e0f085be2d64",
+        "name": "Rick Ross",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "bf16775d-b2e2-4e8b-9122-ef80cda6e461",
+    "title": "everything i wanted",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-11-13",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "bf21241d-de4f-4a94-adb5-d9c18d0a3656",
+    "title": "So Good",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-11-15",
+    "artist_credit": [
+      {
+        "mbid": "bfbaa468-c0d4-4a3c-bb2a-cf71e88ff2c7",
+        "name": "Shanell",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c0fa267d-762d-4772-af18-9bebc08a14aa",
+    "title": "10,000 Hours",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-10-04",
+    "artist_credit": [
+      {
+        "mbid": "33cf3954-10af-4dcb-985f-9420d1fa4168",
+        "name": "Dan + Shay",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c23a7995-9f2a-4716-8812-3b35d05eddd3",
+    "title": "STAY",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-07-09",
+    "artist_credit": [
+      {
+        "mbid": "80609a00-b394-4a49-975b-2db6b543fa97",
+        "name": "The Kid LAROI",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c3137ebd-fa0f-43d0-9a8f-3cabb4a7d7fc",
+    "title": "Why You Always Hatin?",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-05-21",
+    "artist_credit": [
+      {
+        "mbid": "6b1cf581-17a9-42c3-927b-d1e2797b1695",
+        "name": "YG",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "c344fb50-2f55-4dd3-879b-b07f0e5387e1",
+        "name": "Kamaiyah",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c38e7c23-ef6c-47ec-8d10-04a5ba314ec7",
+    "title": "Forever",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2009-01-01",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " ft. "
+      },
+      {
+        "mbid": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Kanye West",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": " and "
+      },
+      {
+        "mbid": "b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+        "name": "Eminem",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c5aa3821-6f4f-4435-91be-c6a5d8e1c5d6",
+    "title": "Miss Me",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2010-01-01",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c5e2c546-fc75-4a1e-aabc-926d63c198f0",
+    "title": "Fingers Crossed",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2015-09-14",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c6309959-a304-48a6-be6c-b41c8fff1271",
+    "title": "I’m Goin In",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2009-09-15",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c7e5af56-fcfe-43a9-8215-438336e1d534",
+    "title": "Cheerious",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2025-04-06",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c7eb7ec0-ec3e-4f67-ac9b-0622586078ac",
+    "title": "Push Ups",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2024-04-13",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "c90021a8-e50b-490d-9c19-373fe0d334f5",
+    "title": "come out and play",
+    "primary_type": "Single",
+    "secondary_types": [
+      "Soundtrack"
+    ],
+    "first_release_date": "2018-11-20",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "ca50ad47-7a41-43ef-8bfb-c96455fe3346",
+    "title": "Sneakin’",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-10-24",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "37b2cb82-ef79-4d46-a184-a549450aa231",
+        "name": "21 Savage",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "ca652fe4-614d-4cc4-8bb0-77aac378187d",
+    "title": "Hold On",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-03-05",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "cbae175d-ff3a-461d-b8a6-a7615010137e",
+    "title": "Change Me",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-12-02",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "cc24e2d1-1678-441e-85fd-cb112c0b6277",
+    "title": "Energy",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2015-01-01",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "cfbc13cf-394c-4ab2-b41b-4f86ee3b26a9",
+    "title": "HYFR (Hell Ya Fucking Right)",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-04-24",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "d024192f-ccd3-4ede-b5a6-8895a1f30ae1",
+    "title": "Right Hand",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2015-07-30",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "d0306b0d-12db-4af6-87e8-cb7e2c7ef56b",
+    "title": "Two Birds, One Stone",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-10-28",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "d4bd97b3-727a-44f1-91c8-d3d82e5583e8",
+    "title": "Woah",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-05-30",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ", "
+      },
+      {
+        "mbid": "78df9860-aedd-4123-95e8-d8d95c5496fd",
+        "name": "The Paradise",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "a62e2b14-812a-41a1-884d-5a138705ad2d",
+        "name": "BlocBoy JB",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "d5e449a2-4fd7-4634-9cc9-35c2a8066a90",
+    "title": "Club Paradise",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2011-09-11",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "d9ad78cf-a66e-4fe8-b2a2-d26f409e2ebd",
+    "title": "Which One",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2025-07-25",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "b0337af1-8d93-4671-b6c9-ba306bf942bf",
+        "name": "Central Cee",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "db98bbfd-90ef-433d-926d-b57cd88f026b",
+    "title": "Stuck with U",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-05-08",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+        "name": "Ariana Grande",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "dbf664c5-3da5-4aaf-b424-ba097e56179c",
+    "title": "Attention",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2022-03-03",
+    "artist_credit": [
+      {
+        "mbid": "b63bd4fd-2050-4c92-a237-576f6f6c97cb",
+        "name": "Omah Lay",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "dc8fab08-2294-412f-baf9-8680205f8991",
+    "title": "Pistols",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2017-12-25",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "dd05831a-3dcd-45c1-ab8a-58e4643796b0",
+    "title": "Jumpman",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2015-11-10",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+        "name": "Future",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "dd97e1f0-2f7a-4af2-9cbd-165f5687904f",
+    "title": "Rockin’ Around the Christmas Tree",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-11-12",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "df110b81-a16a-44dd-9f1c-c1be4985dcc9",
+    "title": "NDA",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-07-02",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "df579c55-c9bb-4ab3-8811-73017e692422",
+    "title": "Happier Than Ever",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-07-30",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "e0a26cb8-ec32-470d-8040-bc550cd91564",
+    "title": "All Around the World",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2012-06-04",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "0638ba22-040f-438d-83a5-9b670c4adaf5",
+        "name": "Ludacris",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "e1678363-875e-4cbe-b531-d0fe749f0e08",
+    "title": "Odio",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2014-01-28",
+    "artist_credit": [
+      {
+        "mbid": "35f343df-3b87-4475-b0e4-d2ba5cc26eea",
+        "name": "Romeo Santos",
+        "joinphrase": " featuring "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "e3f31e23-85f4-4205-bc1d-8602b99f1376",
+    "title": "Summer Sixteen",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-01-30",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "e51fdd2b-df00-4d8a-a808-a26c7de210dc",
+    "title": "Love Thru the Computer",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-05-30",
+    "artist_credit": [
+      {
+        "mbid": "36494952-f434-45d8-a958-8b4acdbcf8a8",
+        "name": "Gucci Mane",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "e7134d40-f3e3-4fc2-83e4-49ad363fea34",
+    "title": "Your Power",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2021-04-29",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "e7b3f75d-3813-434e-92c2-fcebc8bc6780",
+    "title": "bitches broken hearts",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-03-30",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "eabcb7ae-8791-468b-9959-c095cdbc063f",
+    "title": "Lonely",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-10-16",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "5a6131f9-f8db-4722-b4d7-6a0c7183c590",
+        "name": "benny blanco",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "ebf85580-7ce4-4855-8936-30ced46a5f0f",
+    "title": "Sorry",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2015-10-23",
+    "artist_credit": [
+      {
+        "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=e0140a67-e4d1-4f13-8a01-364355bee46e&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Ae0140a67-e4d1-4f13-8a01-364355bee46e+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "ed26b69a-7750-47d5-90bc-951bf128f4f9",
+    "title": "Fear",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2009-09-15",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "eea2c970-ad39-49da-abec-e5bbdedcb7da",
+    "title": "4PM in Calabasas",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-06-04",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "eed89fe8-1b08-4e95-8098-980e7c6f3186",
+    "title": "Won’t Be Late",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2019-08-16",
+    "artist_credit": [
+      {
+        "mbid": "a17ce9c3-8f6f-4dcc-a1b7-2a04ab9e31f0",
+        "name": "Swae Lee",
+        "joinphrase": " ft. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "efb958ef-8de6-4b04-b0e8-a2578e1fca21",
+    "title": "POPSTAR",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2020-07-17",
+    "artist_credit": [
+      {
+        "mbid": "081a2d60-9791-4e05-a075-f1890355eeee",
+        "name": "DJ Khaled",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "f02f9bc1-c253-48b3-b70a-efb58c1536a3",
+    "title": "We Made It",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2013-12-25",
+    "artist_credit": [
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "29eead4d-3793-4625-8727-c03edbb38b8b",
+        "name": "Soulja Boy",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "f2288228-fc8a-43cf-9b45-b936c8db1f0b",
+    "title": "lovely",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2018-04-19",
+    "artist_credit": [
+      {
+        "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "name": "Billie Eilish",
+        "joinphrase": " & "
+      },
+      {
+        "mbid": "28737730-ec70-4da5-89c5-77ac13c5c34d",
+        "name": "Khalid",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&limit=100&offset=0&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3Af4abc0b5-3f7a-4eff-8f78-ac078dbce533+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  },
+  {
+    "mbid": "fcd8fdec-d341-4b68-9e89-19a6e53d5abc",
+    "title": "Used to This",
+    "primary_type": "Single",
+    "secondary_types": [],
+    "first_release_date": "2016-11-04",
+    "artist_credit": [
+      {
+        "mbid": "48262e82-db9f-4a92-b650-dfef979b73ec",
+        "name": "Future",
+        "joinphrase": " feat. "
+      },
+      {
+        "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "joinphrase": ""
+      }
+    ],
+    "source": "https://musicbrainz.org/ws/2/release-group?artist=9fff2f8a-21e6-47de-a2b8-7f449929d43f&fmt=json&limit=100&offset=100&type=album%7Csingle%7Cep&inc=artist-credits",
+    "official_evidence_query": "https://musicbrainz.org/ws/2/release-group/?query=arid%3A9fff2f8a-21e6-47de-a2b8-7f449929d43f+AND+status%3Aofficial+AND+%28primarytype%3Aalbum+OR+primarytype%3Asingle+OR+primarytype%3Aep%29&fmt=json&limit=100&offset=0"
+  }
+]
