@@ -35,6 +35,7 @@ secrets.json
 
 # Frontend dependencies and build output
 node_modules/
+web/public/data/
 dist/
 build/
 .next/
@@ -51,3 +52,6 @@ coverage/
 *.swo
 *.tmp
 *.log
+
+# TypeScript incremental build state
+*.tsbuildinfo
